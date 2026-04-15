@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For sayang💖</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <audio id="music" loop>
+        <source src="https://files.catbox.moe/9l4n6w.mp3" type="audio/mp3">
+    </audio>
+
+    <div class="screen" id="screen1">
+        <h1>💌 Ada sesuatu untuk kamu sayang...</h1>
+        <button onclick="start()">Klik untuk mulai</button>
+    </div>
+
+    <div class="screen hidden-screen" id="screen2">
+        <div class="card">
+            <h2>Menuju hari spesial kamu sayang💖</h2>
+            <div id="countdown" class="countdown">Menghitung waktu...</div>
+            <button onclick="next()">Lanjut</button>
+        </div>
+    </div>
+
+    <div class="screen hidden-screen" id="screen3">
+        <div class="card">
+            <div class="name">sayangku 💖</div>
+            <div class="typing-container">
+                <p id="typingText" class="typing"></p>
+            </div>
+            <button onclick="showGallery()">Lihat Kenangan 📸</button>
+        </div>
+    </div>
+
+    <div class="screen hidden-screen" id="screen4">
+        <div class="card">
+            <h3>Kenangan kita 💖</h3>
+            <div class="gallery">
+                <img src="dinda1.jpeg" class="active" alt="Memori 1">
+                <img src="dinda2.jpeg" alt="Memori 2">
+                <img src="dinda3.jpeg" alt="Memori 3">
+            </div>
+            <button onclick="showFinal()">Buka surat 💌</button>
+        </div>
+    </div>
+
+    <div class="screen hidden-screen" id="screen5">
+        <div class="card card-scroll">
+            <h2 style="color: #ff7eb3;">🎉 Happy Birthday 🎉</h2>
+            
+            <p class="surat-teks" style="font-style: italic;">
+                "Kota ini tak sama tanpa mu"
+            </p>
+            
+            <p class="surat-teks">
+                sayang...<br><br>
+                Aku nggak tau harus mulai dari mana.
+                Tapi kalau aku boleh jujur,
+                sejak kamu hadir di hidupku,
+                banyak hal berubah tanpa aku sadari.
+            </p>
+
+            <p class="surat-teks">
+                Hal-hal kecil jadi terasa berarti.
+                Hari-hari biasa jadi punya warna.
+                Dan entah kenapa...
+                semuanya terasa lebih hidup.
+            </p>
+
+            <p class="surat-teks">
+                Aku mungkin bukan orang terbaik,
+                bukan juga yang selalu ada di setiap waktu.
+                Tapi satu hal yang pasti,
+                aku selalu punya tempat untuk kamu di sini.
+            </p>
+
+            <p class="surat-teks">
+                Di umur kamu yang baru ini,
+                aku cuma berharap satu hal:<br><br>
+                Semoga kamu selalu bahagia.<br>
+                Walaupun nanti bukan aku alasannya.
+            </p>
+
+            <p class="surat-teks" style="font-weight: 600; color: #ff7eb3; margin-top: 20px;">
+                💖 Selamat ulang tahun sayangku 💖
+            </p>
+        </div>
+    </div>
+
+    <script src="jr.js"></script>
+</body>
+</html>
